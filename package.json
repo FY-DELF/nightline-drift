@@ -1,0 +1,13 @@
+{
+  "name": "nightline-drift",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "esbuild preview/main.js --bundle --outfile=preview/generated/game.js --servedir=. --serve=127.0.0.1:4173",
+    "build:preview": "esbuild preview/main.js --bundle --minify --outfile=preview/generated/game.js",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

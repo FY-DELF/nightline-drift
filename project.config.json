@@ -1,0 +1,13 @@
+{
+  "description": "夜线漂移",
+  "projectname": "nightline-drift",
+  "appid": "wxe0530bd79949fdb7",
+  "compileType": "game",
+  "miniprogramRoot": "minigame/",
+  "setting": {
+    "es6": true,
+    "minified": true,
+    "urlCheck": true
+  },
+  "condition": {}
+}
